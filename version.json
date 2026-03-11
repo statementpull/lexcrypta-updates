@@ -1,0 +1,8 @@
+{"version": "8.0.0"}
+```
+
+**5.** Click **Commit new file**
+
+**6.** Now go to your file, click the **Raw** button — copy that URL. It'll look like:
+```
+https://raw.githubusercontent.com/statementpull/lexcrypta-updates/main/version.json
